@@ -9,18 +9,18 @@ const os = require('os');
 
 const BIN_NAME = 'bright-sdk-downloader';
 const DOWNLOADER_REPO = 'BrightSDK/bright-sdk-downloader-rs';
-const DOWNLOADER_VERSION = '1.1.1';
+const DOWNLOADER_VERSION = '2.0.0';
 
 const CHECKSUMS = {
-    '1.1.1': {
+    '2.0.0': {
         'bright-sdk-downloader-linux-x64':
-            'bbe823fdc4dddb350d1965cf7cfbd31c024e375336e953aa7130277f1909bd9c',
+            'a5b0fa17b0314e28b53d262df8819a9120eb87aea966c0fcf13a8aaed51b6789',
         'bright-sdk-downloader-macos-arm64':
-            'e4fffe0800322afd275b70ef3b6307ec57dba8aea37e616363389809cc535f3a',
+            'a93f3a0c0c3bd78346283200c3517623a709cc4913e7aff7c720947879e903bf',
         'bright-sdk-downloader-macos-x64':
-            '7b49226186a2ca5e14cc87d84047de28a588ba06365fcb6e0a92048bf67b5b7d',
+            '45b9c3e4e83a5e07ac877309c647ff67bd08bbec1b131eaf89d99cb05b29d029',
         'bright-sdk-downloader-win-x64.exe':
-            '733e3d09ce5224ea46b4e977eb563f97efb56f91cf9e628be9e051e1eb355723',
+            '60202dc247a5467d3ac691cdcc241ebe99704855b59a1e0fc1975e88ff6f56bf',
     },
 };
 
