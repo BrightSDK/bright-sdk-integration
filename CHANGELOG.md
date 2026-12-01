@@ -2,6 +2,13 @@
 
 All notable changes to this project will be documented in this file.
 
+## [Unreleased]
+
+### Security
+- Update downloader binary version to 2.0.0 with pinned platform checksums. The
+  downloader now fails closed when the release config has no SHA-256 for an
+  archive.
+
 ## [1.8.0] - 2026-10-20
 
 ### Changed
